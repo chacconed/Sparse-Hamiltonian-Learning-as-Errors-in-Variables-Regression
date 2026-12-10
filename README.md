@@ -5,7 +5,7 @@ Author: Jishnu Mahmud (jmahmud@vols.utk.edu)
 
 This project learns which interactions drive a small quantum device, and how strong they are, from simulated finite-shot measurements. Integrating the Heisenberg equation of motion over time turns the nonlinear learning problem into a sparse linear regression. Both sides of that regression are built from noisy shot averages, so it is an errors-in-variables problem. We correct the Gram matrix for the known shot noise (CoCoLasso) and solve the resulting ℓ1-regularized problem with FISTA along a warm-started regularization path.
 
-## The main idea
+## Idea
 
 1. **Model.** The unknown Hamiltonian is a sparse combination of Pauli strings,
    H(θ) = Σ_j θ_j P_j, over a dictionary of all one-qubit terms and all nearest-neighbor two-qubit terms on an open chain (p = 3n + 9(n−1), so p = 39 for n = 4).
