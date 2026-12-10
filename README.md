@@ -25,15 +25,8 @@ These are from simulated chains of four qubits with 39 candidate terms and 6 tru
 - A reference estimator that knows the noiseless design is still 26–40% more accurate, so the correction closes only part of the gap.
 - Each regularization path of 30 penalties is solved in under half a second.
 
-Full numbers, figures and discussion are in the report.
+Full numbers, figures, and discussion are in the report.
 
-## Repository contents
-
-| Path | What it is |
-|---|---|
-| `sparse_hamiltonian_learning.ipynb` | All code: simulator, regression builder, solvers, experiments and figures |
-| `report/` | The project report (LaTeX source, figures and PDF) |
-| `README.md` | This file |
 
 ### Notebook sections
 
@@ -43,7 +36,7 @@ Full numbers, figures and discussion are in the report.
 4. Optimization: FISTA on the Gram form and the PSD projection for the corrected Gram matrix
 5. Evaluation metrics (support F1, relative error, attenuation, test RMSE)
 6. Sanity checks (identity residual, agreement with PennyLane, agreement of FISTA with CVXPY)
-7. One trial, end to end
+7. One trial, end-to-end
 8. Experiment E1: shot-budget sweep, n = 4, N_s ∈ {10, 30, 100, 300, 1000, 3000}, 30 trials each
 9. Experiment E2: system size, n = 3, 4, 5, N_s = 30, 20 trials each
 10. Experiment E3: one fixed Hamiltonian with two weak terms
